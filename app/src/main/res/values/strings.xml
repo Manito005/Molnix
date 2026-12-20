@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="acc_desc">Permite que o Jarvis feche apps (Forçar parada) e use os botões globais Voltar, Início, Recentes e Bloquear.</string>
+</resources>
